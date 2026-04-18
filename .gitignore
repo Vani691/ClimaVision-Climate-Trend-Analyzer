@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data files (optional - keep raw if small)
+data/processed/
+*.csv
+
+# Logs
+*.log
+
+# Streamlit cache
+.streamlit/
+
+# Model artifacts (if any later)
+models/
+
+# Large files
+*.zip
+*.tar
