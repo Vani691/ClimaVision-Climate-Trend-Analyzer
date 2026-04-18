@@ -170,7 +170,7 @@ Follow these steps to run the project locally.
 
 ### 1. Clone the Repository
 ```bash
-git clone <your-repo-link>
+git clone https://github.com/Vani691/ClimaVision-Climate-Trend-Analyzer.git
 cd ClimaVision-Climate_Trend_Analyzer
 ```
 
